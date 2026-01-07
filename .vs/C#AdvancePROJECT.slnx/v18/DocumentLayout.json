@@ -1,0 +1,550 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\user\\systemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\user\\systemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\user\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\user\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\usermanagmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\usermanagmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\fileservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\fileservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\exciption\\fileoperationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\exciption\\fileoperationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\user\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\user\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\user\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\user\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Vaildators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\FileService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\UserManagementService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\posservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\posservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\stock\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\stock\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\interface\\ipurchasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\interface\\ipurchasing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\stock\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\stock\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\stock\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\stock\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\stock\\customerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\stock\\customerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\services\\ordersrevices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\services\\ordersrevices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\exciption\\userauthenticationexciption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\exciption\\userauthenticationexciption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\exciption\\insufficientstockexciption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\exciption\\insufficientstockexciption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\interface\\ioreroperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\interface\\ioreroperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\stock\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\stock\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\exciption\\invalidordereception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\exciption\\invalidordereception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\exciption\\productnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\exciption\\productnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\IT CENTER\\AppData\\Local\\Temp\\dc763903-b86e-4b39-85df-11a5af071d8a_store-management-console-main.zip.d8a\\store-management-console-main\\Services\\FileRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\c#advanceproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\c#advanceproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|c:\\users\\it center\\source\\repos\\c#advanceproject\\c#advanceproject\\c#advanceproject.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{60D91F9B-3BC7-E0CC-13DA-C49E605E5292}|C#AdvancePROJECT\\C#AdvancePROJECT.csproj|solutionrelative:c#advanceproject\\c#advanceproject.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Category.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\stock\\Category.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Category.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\stock\\Category.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:32:05.738Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Validator.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Validator.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Validator.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Validator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:48:27.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Vaildators.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Vaildators.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Vaildators.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Vaildators.cs",
+              "RelativeToolTip": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Vaildators.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:47:25.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileServices.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\FileServices.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\FileServices.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\FileServices.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\FileServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:46:46.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\FileService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\FileService.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\FileService.cs",
+              "RelativeToolTip": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\FileService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwFoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:45:30.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAAACsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:42:59.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserManagementService.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\UserManagementService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\UserManagementService.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\UserManagementService.cs",
+              "RelativeToolTip": "..\\..\\..\\Documents\\WarehouseManagementSystem\\WarehouseManagementSystem\\WarehouseManagementSystem-1\\WarehouseManagementSystem\\UserManagementService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAJIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:39:05.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserManagmentServices.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\UserManagmentServices.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\UserManagmentServices.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\UserManagmentServices.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\UserManagmentServices.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T19:50:21.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\ReportService.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\ReportService.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\ReportService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwIUAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:51:59.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\AppData\\Local\\Temp\\dc763903-b86e-4b39-85df-11a5af071d8a_store-management-console-main.zip.d8a\\store-management-console-main\\Services\\FileRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\dc763903-b86e-4b39-85df-11a5af071d8a_store-management-console-main.zip.d8a\\store-management-console-main\\Services\\FileRepository.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\AppData\\Local\\Temp\\dc763903-b86e-4b39-85df-11a5af071d8a_store-management-console-main.zip.d8a\\store-management-console-main\\Services\\FileRepository.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\dc763903-b86e-4b39-85df-11a5af071d8a_store-management-console-main.zip.d8a\\store-management-console-main\\Services\\FileRepository.cs [Read Only]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:56:02.412Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderSrevices.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\OrderSrevices.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\OrderSrevices.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\OrderSrevices.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\OrderSrevices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCgAAACnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:47:10.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PosServices.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\PosServices.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\PosServices.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\PosServices.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\PosServices.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAADwvzYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:40:56.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\ProductServices.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\ProductServices.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\ProductServices.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\ProductServices.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwH8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T15:04:29.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "C#AdvancePROJECT.csproj",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "RelativeToolTip": "C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-04T14:15:48.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\AuthenticationService.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\AuthenticationService.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\AuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:37:54.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\services\\CategoryService.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T08:20:22.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileOperationException.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\FileOperationException.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Exciption\\FileOperationException.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\FileOperationException.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Exciption\\FileOperationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:04:25.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserAuthenticationExciption.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\UserAuthenticationExciption.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Exciption\\UserAuthenticationExciption.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\UserAuthenticationExciption.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Exciption\\UserAuthenticationExciption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:28:15.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InvalidOrderEception.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\InvalidOrderEception.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Exciption\\InvalidOrderEception.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\InvalidOrderEception.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Exciption\\InvalidOrderEception.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T11:20:01.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "InsufficientStockExciption.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\InsufficientStockExciption.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Exciption\\InsufficientStockExciption.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\InsufficientStockExciption.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Exciption\\InsufficientStockExciption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T09:53:14.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\ProductNotFoundException.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Exciption\\ProductNotFoundException.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Exciption\\ProductNotFoundException.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Exciption\\ProductNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:54:24.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IorerOperation.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Interface\\IorerOperation.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Interface\\IorerOperation.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Interface\\IorerOperation.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Interface\\IorerOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:42:07.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ipurchasing.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Interface\\Ipurchasing.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Interface\\Ipurchasing.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Interface\\Ipurchasing.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Interface\\Ipurchasing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:35:24.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SystemManager.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\SystemManager.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\User\\SystemManager.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\SystemManager.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\User\\SystemManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:24:18.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Cashier.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\Cashier.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\User\\Cashier.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\Cashier.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\User\\Cashier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:19:24.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\Admin.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\User\\Admin.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\Admin.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\User\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:15:40.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\User.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\User\\User.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\User\\User.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\User\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:15:36.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\OrderItem.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\stock\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\OrderItem.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\stock\\OrderItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:14:57.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "C#AdvancePROJECT",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "RelativeToolTip": "C#AdvancePROJECT\\C#AdvancePROJECT.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T14:58:00.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Order.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\stock\\Order.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Order.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\stock\\Order.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T20:18:25.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\CustomerInfo.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\stock\\CustomerInfo.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\CustomerInfo.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\stock\\CustomerInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:44:53.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Product.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\stock\\Product.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\stock\\Product.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\stock\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:00:51.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Program.cs",
+              "RelativeDocumentMoniker": "C#AdvancePROJECT\\Program.cs",
+              "ToolTip": "C:\\Users\\IT CENTER\\source\\repos\\C#AdvancePROJECT\\C#AdvancePROJECT\\Program.cs",
+              "RelativeToolTip": "C#AdvancePROJECT\\Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwBsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:27:48.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
